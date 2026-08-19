@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>印♡象♡深♡刻计算器</title>
     <link rel="shortcut icon" type="image/x-icon"
-        href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGOfPtRkwAAACBjSFJNAAB6JQAAgIMAAPn/AACA6AAAdTAAAOpgAAA6lwAAF2+XqZnUAAABI0lEQVR4nGL8//8/AyUAIICYKNINBAABxILMYWRkZDCUlf3PxsWOU8Ovbz8Zzj9+zAhzOUAAobiAkGYQAMmD1MH4AAGE4YVyHmEUmhAACCBG5EBcb2KBEaKdX95i1Xjixm1GEA0QQEz4FIP4BQ3NDMdv3AJjEBsdAAQQA8gFMGyurvIfhNcZm4Pp5cuX/0cG/4AQJAaSg+kBCCAUL1hoqKJ44cWP3wz3H9xnUFRQBPNBbBCw1FCDewEggPCmA5hmmEYQWLliJYoagABCcYGRnBxKNIL8jQ5AtoMAzAUAAYTXBSDbUvTN4bSRoRFDiYEdODHBAEAAobgAlhJBbJhLQBq2X78MZrtWFjF0lZWhpESAAGKkNDMBBBDFmQkggCg2ACDAACeNk0X3s8cKAAAAAElFTkSuQmCC">
-    <script src="./noitaLib.js"></script>
-    <script web-woker>
+        href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMBAMAAACkW0HUAAAAElBMVEUAAAD+//6uOT6np6clIyJiLjVBNK5TAAAAAXRSTlMAQObYZgAAADhJREFUeNpjYEAFCgogkklJCcxTUjEUBnGZBQUNgDSLiKMAkGJ0dATxGAUFQWqYg0PAelSDYWYAAIW0A+mE69AZAAAAAElFTkSuQmCC">
+    <script src="../noitaLib.js"></script>
+    <script>
         let solutions = [];//解决方案数组
         let maxRenderRowAmount = 16;//default
         const runWebWorker = (() => {
@@ -151,7 +151,6 @@
             return () => new Worker(URL.createObjectURL(new Blob([`(${webWorker.toString()})()`])));
         })();
         let worker = runWebWorker();
-        console.groupCollapsed("noitaLib解析信息")
     </script>
     <style>
         [type="number"] {
